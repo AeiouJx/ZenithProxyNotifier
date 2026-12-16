@@ -36,3 +36,7 @@ dataGenerator/run
 
 # Ignore Gradle build output directory
 build
+
+# Local design/plan notes (kept out of the repository)
+/design.md
+/hub-plan.md
